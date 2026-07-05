@@ -1,0 +1,31 @@
+# OS Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Editor backups
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# Node modules (if you add any)
+node_modules/
+npm-debug.log
+
+# Build files
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# IDE
+*.iml

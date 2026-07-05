@@ -1,0 +1,2070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mziyonke Driving School - Premium professional driving lessons, learner's licence preparation, and driver training in South Africa. Award-winning instructors, highest pass rates, 5-star rated.">
+    <meta name="keywords" content="Driving School South Africa, Learner's Licence Training, Code 8, Code 10, Code 14 Driving Lessons, Professional Driving School, Johannesburg">
+    <meta name="author" content="Mziyonke Driving School">
+    <meta name="theme-color" content="#0066CC">
+    <title>Mziyonke Driving School | Premium Driving Lessons - #1 Rated in South Africa</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #0066CC;
+            --dark-blue: #004399;
+            --light-blue: #E6F0FF;
+            --gold: #D4AF37;
+            --white: #FFFFFF;
+            --dark-gray: #1a1a1a;
+            --light-gray: #f8f9fa;
+            --border-color: #e0e0e0;
+            --shadow: 0 10px 40px rgba(0, 102, 204, 0.15);
+            --shadow-hover: 0 20px 60px rgba(0, 102, 204, 0.25);
+            --shadow-xl: 0 25px 80px rgba(0, 102, 204, 0.3);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--dark-gray);
+            background-color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--light-gray);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, var(--primary-blue), var(--dark-blue));
+            border-radius: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, var(--dark-blue), var(--primary-blue));
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--dark-gray);
+            letter-spacing: -0.5px;
+        }
+
+        h1 {
+            font-size: 3.8rem;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 2.8rem;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        h3 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.05rem;
+            margin-bottom: 15px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        a {
+            color: var(--primary-blue);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--dark-blue);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 36px;
+            border-radius: 10px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 2px solid transparent;
+            text-decoration: none;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: left 0.4s ease;
+            z-index: 0;
+        }
+
+        .btn:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            color: var(--white);
+            box-shadow: var(--shadow);
+            position: relative;
+            z-index: 1;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .btn-secondary {
+            background: var(--white);
+            color: var(--primary-blue);
+            border: 2px solid var(--primary-blue);
+        }
+
+        .btn-secondary:hover {
+            background: var(--light-blue);
+            transform: translateY(-4px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, var(--gold), #c59f1f);
+            color: var(--dark-gray);
+            box-shadow: var(--shadow);
+            font-weight: 700;
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        nav.scrolled {
+            background: rgba(255, 255, 255, 0.99);
+            box-shadow: 0 5px 30px rgba(0, 102, 204, 0.1);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--primary-blue);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .logo-icon {
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--gold));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 800;
+            font-size: 1.4rem;
+            box-shadow: 0 4px 15px rgba(0, 102, 204, 0.3);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 45px;
+        }
+
+        .nav-links a {
+            color: var(--dark-gray);
+            font-weight: 600;
+            transition: all 0.3s ease;
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--primary-blue);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-blue), var(--gold));
+            transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border-radius: 3px;
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            display: flex;
+            gap: 15px;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            width: 28px;
+            height: 3px;
+            background: var(--primary-blue);
+            margin: 6px 0;
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+            color: var(--white);
+            padding: 200px 20px 120px;
+            text-align: center;
+            margin-top: 70px;
+            position: relative;
+            overflow: hidden;
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 700px;
+            height: 700px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 25s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -15%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 30s ease-in-out infinite reverse;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            animation: slideInUp 1s cubic-bezier(0.4, 0, 0.2, 1);
+            max-width: 900px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 25px;
+            color: var(--white);
+            font-weight: 900;
+            line-height: 1.15;
+            animation: slideInUp 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .hero .subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 50px;
+            color: rgba(255, 255, 255, 0.95);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: slideInUp 1.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: slideInUp 1.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.2);
+            border: 2px solid var(--gold);
+            color: var(--gold);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+            animation: slideInUp 1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-40px); }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(60px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-60px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(60px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(0, 102, 204, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(0, 102, 204, 0.6); }
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 20px;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .section-title h2 {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-blue), var(--gold));
+            border-radius: 3px;
+        }
+
+        .section-title p {
+            margin-top: 40px;
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* About Section */
+        #about {
+            background: linear-gradient(180deg, var(--light-gray) 0%, var(--white) 100%);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            color: var(--primary-blue);
+            margin-top: 30px;
+        }
+
+        .about-highlights {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .highlight {
+            display: flex;
+            gap: 25px;
+            align-items: flex-start;
+            padding: 20px;
+            background: var(--white);
+            border-radius: 12px;
+            transition: all 0.4s ease;
+            border-left: 5px solid transparent;
+        }
+
+        .highlight:hover {
+            transform: translateX(10px);
+            box-shadow: var(--shadow);
+            border-left-color: var(--gold);
+        }
+
+        .highlight-icon {
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--gold));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 700;
+            font-size: 1.4rem;
+            flex-shrink: 0;
+            box-shadow: var(--shadow);
+        }
+
+        .about-image {
+            width: 100%;
+            height: 450px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 6rem;
+            position: relative;
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 30%, rgba(212, 175, 55, 0.3), transparent);
+        }
+
+        /* Services Section */
+        #services {
+            background: var(--white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border: 2px solid var(--border-color);
+            border-radius: 18px;
+            padding: 45px;
+            text-align: center;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--light-blue), rgba(212, 175, 55, 0.08));
+            transition: left 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 0;
+        }
+
+        .service-card:hover::before {
+            left: 0;
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: var(--shadow-xl);
+            border-color: var(--primary-blue);
+        }
+
+        .service-icon {
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 2.5rem;
+            margin: 0 auto 25px;
+            position: relative;
+            z-index: 1;
+            box-shadow: var(--shadow);
+        }
+
+        .service-card h3 {
+            position: relative;
+            z-index: 1;
+        }
+
+        .service-card p {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Why Choose Us */
+        #why-us {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+            color: var(--white);
+        }
+
+        #why-us .section-title h2 {
+            background: linear-gradient(135deg, var(--white), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+        }
+
+        .feature-box {
+            background: rgba(255, 255, 255, 0.12);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 18px;
+            padding: 40px;
+            text-align: center;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-box::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.3), transparent);
+            border-radius: 50%;
+            transition: all 0.6s ease;
+        }
+
+        .feature-box:hover::before {
+            top: -25%;
+            right: -25%;
+        }
+
+        .feature-box:hover {
+            background: rgba(255, 255, 255, 0.18);
+            border-color: var(--gold);
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(212, 175, 55, 0.3);
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--gold), rgba(212, 175, 55, 0.7));
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--dark-blue);
+            font-size: 2rem;
+            margin: 0 auto 25px;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+
+        .feature-box h3 {
+            color: var(--white);
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .feature-box p {
+            color: rgba(255, 255, 255, 0.9);
+            position: relative;
+            z-index: 1;
+        }
+
+        /* How It Works */
+        #how-it-works {
+            background: linear-gradient(180deg, var(--white) 0%, var(--light-gray) 100%);
+        }
+
+        .steps-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 35px;
+            margin-top: 60px;
+        }
+
+        .step {
+            background: var(--white);
+            border-radius: 18px;
+            padding: 50px 35px;
+            text-align: center;
+            position: relative;
+            box-shadow: var(--shadow);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            overflow: hidden;
+        }
+
+        .step::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-blue), var(--gold));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .step:hover::before {
+            transform: scaleX(1);
+        }
+
+        .step:hover {
+            transform: translateY(-15px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .step-number {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--gold));
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 2rem;
+            font-weight: 800;
+            margin: 0 auto 25px;
+            box-shadow: var(--shadow);
+        }
+
+        .step h3 {
+            color: var(--primary-blue);
+        }
+
+        /* Testimonials */
+        #testimonials {
+            background: var(--light-gray);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 35px;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            border-radius: 18px;
+            padding: 45px;
+            position: relative;
+            box-shadow: var(--shadow);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 2px solid transparent;
+            overflow: hidden;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 10px;
+            left: 15px;
+            font-size: 4rem;
+            color: var(--gold);
+            opacity: 0.3;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-12px);
+            box-shadow: var(--shadow-xl);
+            border-color: var(--primary-blue);
+        }
+
+        .stars {
+            color: var(--gold);
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 25px;
+            line-height: 1.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 8px;
+            font-size: 1.05rem;
+        }
+
+        .testimonial-role {
+            font-size: 0.95rem;
+            color: #888;
+        }
+
+        /* Pricing */
+        #pricing {
+            background: var(--white);
+        }
+
+        .pricing-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+            gap: 35px;
+            margin-top: 60px;
+        }
+
+        .pricing-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 50px 40px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            border: 2px solid var(--border-color);
+            overflow: hidden;
+        }
+
+        .pricing-card::before {
+            content: '';
+            position: absolute;
+            top: -100%;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--light-blue), rgba(212, 175, 55, 0.1));
+            transition: top 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 0;
+        }
+
+        .pricing-card:hover::before {
+            top: 0;
+        }
+
+        .pricing-card.featured {
+            transform: scale(1.06);
+            border: 2px solid var(--primary-blue);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .pricing-card.featured:hover {
+            transform: scale(1.08) translateY(-15px);
+        }
+
+        .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--gold), #c59f1f);
+            color: var(--dark-gray);
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .pricing-card h3 {
+            position: relative;
+            z-index: 1;
+        }
+
+        .price {
+            font-size: 2.8rem;
+            color: var(--primary-blue);
+            font-weight: 800;
+            margin: 25px 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .price-currency {
+            font-size: 1.3rem;
+        }
+
+        .price-period {
+            color: #888;
+            font-size: 0.98rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .pricing-features {
+            text-align: left;
+            margin: 35px 0;
+            padding: 35px 0;
+            border-top: 2px solid var(--border-color);
+            border-bottom: 2px solid var(--border-color);
+            position: relative;
+            z-index: 1;
+        }
+
+        .pricing-features li {
+            list-style: none;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            font-size: 0.95rem;
+        }
+
+        .pricing-features li:last-child {
+            border-bottom: none;
+        }
+
+        .pricing-features li::before {
+            content: '✓';
+            color: var(--gold);
+            font-weight: 800;
+            margin-right: 12px;
+            font-size: 1.3rem;
+        }
+
+        /* FAQ Section */
+        #faq {
+            background: linear-gradient(180deg, var(--light-gray) 0%, var(--white) 100%);
+        }
+
+        .faq-container {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+            border: 2px solid var(--border-color);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: var(--shadow);
+        }
+
+        .faq-item:hover {
+            border-color: var(--primary-blue);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .faq-question {
+            background: var(--light-gray);
+            padding: 25px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--dark-gray);
+            transition: all 0.4s ease;
+            font-size: 1.05rem;
+        }
+
+        .faq-item.active .faq-question {
+            background: linear-gradient(135deg, var(--light-blue), rgba(212, 175, 55, 0.1));
+            color: var(--primary-blue);
+        }
+
+        .faq-toggle {
+            font-size: 1.6rem;
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            color: var(--primary-blue);
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            padding: 25px;
+            background: var(--white);
+            color: #555;
+            line-height: 1.9;
+            display: none;
+            font-size: 0.98rem;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+            animation: slideDown 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Contact Section */
+        #contact {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+            color: var(--white);
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 45px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 25px;
+            transition: all 0.4s ease;
+        }
+
+        .contact-item:hover {
+            transform: translateX(10px);
+        }
+
+        .contact-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(212, 175, 55, 0.25);
+            border: 2px solid var(--gold);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-size: 1.8rem;
+            flex-shrink: 0;
+            transition: all 0.4s ease;
+        }
+
+        .contact-item:hover .contact-icon {
+            background: rgba(212, 175, 55, 0.35);
+            transform: scale(1.1);
+        }
+
+        .contact-details h3 {
+            color: var(--white);
+            margin-bottom: 12px;
+        }
+
+        .contact-details p {
+            color: rgba(255, 255, 255, 0.95);
+            margin: 5px 0;
+        }
+
+        .contact-form {
+            background: rgba(255, 255, 255, 0.12);
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            border-radius: 20px;
+            padding: 50px;
+            backdrop-filter: blur(10px);
+            transition: all 0.4s ease;
+        }
+
+        .contact-form:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.35);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 700;
+            color: var(--white);
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.15);
+            color: var(--white);
+            font-family: inherit;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            font-size: 0.95rem;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            background: rgba(255, 255, 255, 0.25);
+            border-color: var(--gold);
+            box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.25);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 140px;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--dark-gray), #0d0d0d);
+            color: var(--white);
+            padding: 70px 20px 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .footer-section h4 {
+            color: var(--gold);
+            margin-bottom: 25px;
+            font-size: 1.15rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-section ul a {
+            color: rgba(255, 255, 255, 0.85);
+            transition: all 0.3s ease;
+        }
+
+        .footer-section ul a:hover {
+            color: var(--gold);
+            transform: translateX(5px);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            font-weight: 700;
+        }
+
+        .social-icon:hover {
+            background: var(--gold);
+            color: var(--dark-gray);
+            transform: translateY(-6px) scale(1.15);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            padding-top: 30px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 35px;
+            right: 35px;
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #25D366, #20C45C);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 2rem;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 500;
+            text-decoration: none;
+            border: 3px solid var(--white);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.15) translateY(-8px);
+            box-shadow: 0 12px 40px rgba(37, 211, 102, 0.5);
+            animation: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero {
+                padding: 140px 20px 80px;
+                min-height: auto;
+            }
+
+            .hero .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .nav-links {
+                gap: 20px;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .nav-links {
+                position: fixed;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background: var(--white);
+                width: 100%;
+                text-align: center;
+                transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+                box-shadow: var(--shadow-hover);
+                gap: 20px;
+                padding: 30px 0;
+            }
+
+            .nav-links.active {
+                left: 0;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 15px;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+            }
+
+            section {
+                padding: 70px 20px;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .about-image {
+                height: 350px;
+            }
+
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+
+            .pricing-card.featured:hover {
+                transform: translateY(-15px);
+            }
+
+            .whatsapp-btn {
+                bottom: 25px;
+                right: 25px;
+                width: 65px;
+                height: 65px;
+                font-size: 1.8rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.9rem;
+            }
+
+            h2 {
+                font-size: 1.6rem;
+            }
+
+            .hero h1 {
+                font-size: 1.7rem;
+            }
+
+            .hero {
+                padding: 120px 15px 60px;
+            }
+
+            .hero .subtitle {
+                font-size: 1rem;
+            }
+
+            .logo {
+                font-size: 1.2rem;
+            }
+
+            section {
+                padding: 50px 15px;
+            }
+
+            .service-card,
+            .pricing-card,
+            .testimonial-card,
+            .step,
+            .feature-box {
+                padding: 30px 20px;
+            }
+
+            .footer-content {
+                gap: 30px;
+            }
+
+            .services-grid,
+            .testimonials-grid,
+            .pricing-cards,
+            .steps-container,
+            .features-grid {
+                gap: 25px;
+            }
+
+            .section-title {
+                margin-bottom: 40px;
+            }
+
+            .section-title p {
+                font-size: 1rem;
+            }
+        }
+
+        .fadeIn {
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mt-30 {
+            margin-top: 30px;
+        }
+
+        .mb-30 {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="navbar">
+            <div class="logo">
+                <div class="logo-icon">🚗</div>
+                <span>Mziyonke</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#why-us" class="nav-link">Why Us</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#contact" class="btn btn-primary">Book a Lesson</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">⭐ TRUSTED BY THOUSANDS | 92% PASS RATE</div>
+                <h1>Your Journey to Driving Success Starts Here</h1>
+                <p class="subtitle">Professional driving lessons, learner's licence preparation, and driver training designed to help you pass with confidence.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-gold">Book a Lesson Now</a>
+                    <a href="#contact" class="btn btn-secondary" style="border-color: white; color: white;">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Mziyonke Driving School</h2>
+                <p>Transforming learner drivers into confident, safe, and competent road users since 2015</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">🎓</div>
+                <div>
+                    <p>Mziyonke Driving School is South Africa's trusted partner for professional driving education. With over a decade of experience, we've helped thousands of learner drivers achieve their licence dreams and develop the skills needed to become safe, responsible drivers.</p>
+                    
+                    <h3>Our Mission</h3>
+                    <p>To provide world-class driving instruction that empowers individuals to become confident, law-abiding drivers who contribute to road safety in South Africa.</p>
+                    
+                    <h3>Our Vision</h3>
+                    <p>To be the leading driving academy in Southern Africa, recognized for excellence in driver training and our unwavering commitment to road safety and driver development.</p>
+
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <div class="highlight-icon">✓</div>
+                            <div>
+                                <h3>Certified Expert Instructors</h3>
+                                <p>All instructors are professionally certified with years of experience in safe driving practices.</p>
+                            </div>
+                        </div>
+                        <div class="highlight">
+                            <div class="highlight-icon">✓</div>
+                            <div>
+                                <h3>Safety-First Approach</h3>
+                                <p>We prioritize road safety with defensive driving techniques and comprehensive training modules.</p>
+                            </div>
+                        </div>
+                        <div class="highlight">
+                            <div class="highlight-icon">✓</div>
+                            <div>
+                                <h3>Industry-Leading Success Rate</h3>
+                                <p>Over 92% of our students pass their driving tests on the first attempt - highest in the region.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Premium Services</h2>
+                <p>Comprehensive driving training programs tailored to your experience level and goals</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📋</div>
+                    <h3>Learner's Licence Preparation</h3>
+                    <p>Complete preparation for your learner's licence test, including theory knowledge, road rules, and practical driving fundamentals with expert guidance.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3>Code 8 Driving Lessons</h3>
+                    <p>Professional lessons for light vehicle operators, covering all essential driving skills, safety protocols, and techniques to pass your test with confidence.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚐</div>
+                    <h3>Code 10 Driving Lessons</h3>
+                    <p>Specialized training for medium vehicle drivers, with advanced techniques for larger vehicles, commercial operations, and specialized handling procedures.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚛</div>
+                    <h3>Code 14 Driving Lessons</h3>
+                    <p>Expert instruction for heavy vehicle operators, including safety procedures, advanced vehicle control, and professional commercial driving standards.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Refresher Driving Courses</h3>
+                    <p>Update your skills and rebuild confidence with our specialized refresher programs designed for experienced drivers returning to the road.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Driving Test Preparation</h3>
+                    <p>Targeted preparation for your final driving test, including mock tests, expert coaching, and personalized feedback for guaranteed success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Mziyonke?</h2>
+                <p>Excellence, expertise, and dedication to your driving success</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">👨‍🏫</div>
+                    <h3>Expert Instructors</h3>
+                    <p>Certified professionals with 10+ years of experience in driver education and road safety excellence.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">📅</div>
+                    <h3>Flexible Schedules</h3>
+                    <p>Lessons available at times that suit your lifestyle - weekdays, weekends, early mornings, or evenings.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">💰</div>
+                    <h3>Affordable Packages</h3>
+                    <p>Competitive pricing starting from R200/month with flexible payment options and special offers available.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🏆</div>
+                    <h3>92% Pass Rate</h3>
+                    <p>Over 92% of our students pass their tests on the first attempt - among the highest in South Africa.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🚙</div>
+                    <h3>Modern Vehicles</h3>
+                    <p>Professional, well-maintained vehicles equipped with dual controls and advanced safety features.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">💬</div>
+                    <h3>Dedicated Support</h3>
+                    <p>Our friendly team is always ready to answer questions and provide guidance via phone, WhatsApp, or in person.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works">
+        <div class="container">
+            <div class="section-title">
+                <h2>How It Works</h2>
+                <p>Simple, straightforward steps to start your driving journey today</p>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Contact Us</h3>
+                    <p>Reach out via phone, WhatsApp, or our online form. Tell us about your driving goals and experience level.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Choose Your Package</h3>
+                    <p>Select from our Code 8, Code 10, or Code 14 packages based on your needs and budget. Flexible payment options available.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Start Training</h3>
+                    <p>Begin your lessons with one of our expert instructors at a time that suits your schedule. Track your progress with dedicated support.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Pass Your Test</h3>
+                    <p>Complete your training and pass your driving test with confidence - most of our students succeed on their first attempt!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Student Success Stories</h2>
+                <p>Hear from real students who achieved their driving dreams with Mziyonke</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"I was absolutely terrified of driving, but Thabani's patient instruction and positive approach completely changed my perspective. I passed my test on the first try! Highly recommended."</p>
+                    <div class="testimonial-author">Naledi Johnson</div>
+                    <div class="testimonial-role">First-time Licence Applicant, Johannesburg</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"The Code 10 training was comprehensive, professional, and thorough. I felt fully prepared for my test. Best investment I've made. Highly recommended for anyone serious about their licence."</p>
+                    <div class="testimonial-author">Thabo Dlamini</div>
+                    <div class="testimonial-role">Commercial Driver, Soweto</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Excellent instructors, flexible scheduling, and affordable prices. The whole experience was smooth and professional from start to finish. I'll definitely recommend Mziyonke to all my friends!"</p>
+                    <div class="testimonial-author">Amina Patel</div>
+                    <div class="testimonial-role">Working Professional, Pretoria</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"After years of procrastination, I finally got my licence! The refresher course gave me back my confidence. Thank you Mziyonke team for your patience and professionalism!"</p>
+                    <div class="testimonial-author">Marcus Williams</div>
+                    <div class="testimonial-role">Returning Driver, Cape Town</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Professional, patient, and knowledgeable instructors. They made the whole process feel manageable and even enjoyable. Worth every penny! Best decision I made."</p>
+                    <div class="testimonial-author">Kagiso Motlanthe</div>
+                    <div class="testimonial-role">Student, Durban</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Best decision I made was choosing Mziyonke. The instructors are not only skilled but genuinely care about their students' progress and safety. Outstanding service!"</p>
+                    <div class="testimonial-author">Grace Okonkwo</div>
+                    <div class="testimonial-role">Young Professional, Ekurhuleni</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Affordable Premium Packages</h2>
+                <p>Flexible pricing options for every budget and experience level - special offers available</p>
+            </div>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <div class="badge">CODE 8 LESSONS</div>
+                    <h3>Learner's Licence</h3>
+                    <div class="price"><span class="price-currency">R</span>500</div>
+                    <div class="price-period">per hour</div>
+                    <ul class="pricing-features">
+                        <li>Flexible hourly scheduling</li>
+                        <li>Theory preparation included</li>
+                        <li>Professional instructor</li>
+                        <li>Safe learning environment</li>
+                        <li>Free learner support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">Get Started</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="badge">🎁 SPECIAL OFFER</div>
+                    <h3>Code 10 Training</h3>
+                    <div class="price"><span class="price-currency">R</span>200</div>
+                    <div class="price-period">per month</div>
+                    <ul class="pricing-features">
+                        <li>✓ Learner: R500</li>
+                        <li>✓ Code 10 License: R2500</li>
+                        <li>✓ Unlimited lessons & truck hire</li>
+                        <li>✓ FREE Learner!</li>
+                        <li>✓ Discounted Price: R2000</li>
+                        <li>✓ Deposit: R1000 (payable later)</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Enroll Now</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="badge">🎁 SPECIAL OFFER</div>
+                    <h3>Code 14 Training</h3>
+                    <div class="price"><span class="price-currency">R</span>350</div>
+                    <div class="price-period">per month</div>
+                    <ul class="pricing-features">
+                        <li>✓ Learners: R500</li>
+                        <li>✓ Code 14 License: R6500</li>
+                        <li>✓ Unlimited lessons & truck hire</li>
+                        <li>✓ FREE Learner!</li>
+                        <li>✓ Discounted Price: R4500</li>
+                        <li>✓ Deposit: R3000 (payable later)</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Unlock Premium</a>
+                </div>
+            </div>
+            <div class="text-center mt-30">
+                <p style="font-size: 1.15rem; color: #666;"><strong style="color: var(--primary-blue);">🎁 LIMITED TIME OFFER:</strong> Get FREE Learner's Licence with any Code 10 or Code 14 package! Remaining balance is payable later. <a href="#contact" style="color: var(--primary-blue); font-weight: 700;">Contact us today</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about our services and packages</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item active">
+                    <div class="faq-question">
+                        <span>Do you offer learner's licence test preparation?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes! We offer comprehensive learner's licence preparation that covers theory knowledge, road rules, and practical driving skills. Our instructors will guide you through everything you need to know to pass your learner's licence test with confidence.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How long does it take to get a driving licence?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        The timeline varies depending on your starting point and learning pace. Most students complete our Standard Package in 4-8 weeks with regular lessons. However, you can progress faster with intensive training or at your own comfortable pace. Contact us for a personalized timeline.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I book lessons for weekends and evenings?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Absolutely! We understand that many of our students have busy weekday schedules. We offer flexible scheduling including weekends, early mornings, and evenings. Contact us to arrange lessons at times that work best for you.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is your success rate for driving tests?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Over 92% of our students pass their driving tests on the first attempt - one of the highest success rates in South Africa. This is thanks to our comprehensive training programs and expert instructors who focus on building your confidence and skill.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Are the vehicles modern and well-maintained?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes! All our training vehicles are modern, professionally maintained, and equipped with dual controls and safety features. We take vehicle safety very seriously to ensure the best learning experience for our students.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I get a refund if I'm not satisfied?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        We stand behind our quality of instruction. If you're not completely satisfied after your first lesson, we offer a full refund, no questions asked. Your satisfaction and safety are our top priorities.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do you offer online theory lessons?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes! We offer both in-person and online theory sessions to accommodate your schedule. You can combine online learning with practical in-vehicle lessons for maximum flexibility and convenience.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What documents do I need to bring for lessons?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        You'll need a valid ID and your learner's licence (once obtained). For your first lesson, simply bring a valid form of identification. Our team will guide you through any other requirements during booking.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get in Touch Today</h2>
+                <p style="color: rgba(255, 255, 255, 0.9);">Ready to start your driving journey? Contact us now and get started!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h3>Call Us</h3>
+                            <p><a href="tel:0642952341" style="color: var(--gold); font-weight: 700;">064 295 2341</a></p>
+                            <p><a href="tel:0103350976" style="color: var(--gold); font-weight: 700;">010 335 0976</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💬</div>
+                        <div class="contact-details">
+                            <h3>WhatsApp</h3>
+                            <p><a href="https://wa.me/27642952341" target="_blank" style="color: var(--gold); font-weight: 700;">Chat with us on WhatsApp</a></p>
+                            <p style="color: rgba(255, 255, 255, 0.8); font-size: 0.9rem; margin-top: 5px;">Instant responses available</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h3>Our Branches</h3>
+                            <p><strong>Vosloorus</strong></p>
+                            <p><strong>Dwanpark</strong></p>
+                            <p><strong>Soweto</strong></p>
+                            <p style="color: rgba(255, 255, 255, 0.8); font-size: 0.9rem; margin-top: 8px;">Based in Johannesburg, Ekurhuleni Vosloorus</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">⭐</div>
+                        <div class="contact-details">
+                            <h3>5-Star Rated</h3>
+                            <p><strong>★★★★★ 5/5 Stars</strong></p>
+                            <p style="color: rgba(255, 255, 255, 0.8); font-size: 0.9rem; margin-top: 5px;">Trusted by hundreds of satisfied students</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+27 64 295 2341" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Tell us about your driving goals..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gold" style="width: 100%; margin-top: 10px;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Mziyonke Driving School</h4>
+                    <p>Premium professional driving lessons and licence preparation in South Africa. Your success is our mission. Trusted by thousands of students.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" title="Facebook">f</a>
+                        <a href="#" class="social-icon" title="Instagram">📷</a>
+                        <a href="#" class="social-icon" title="LinkedIn">in</a>
+                        <a href="#" class="social-icon" title="YouTube">▶</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Learner's Licence Prep</a></li>
+                        <li><a href="#services">Code 8 Training</a></li>
+                        <li><a href="#services">Code 10 Training</a></li>
+                        <li><a href="#services">Code 14 Training</a></li>
+                        <li><a href="#services">Test Preparation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📞 <strong>064 295 2341</strong></p>
+                    <p>📞 <strong>010 335 0976</strong></p>
+                    <p>💬 WhatsApp: <strong>064 295 2341</strong></p>
+                    <p style="margin-top: 15px;"><strong>📍 Our Branches:</strong></p>
+                    <p>🏢 Vosloorus</p>
+                    <p>🏢 Dwanpark</p>
+                    <p>🏢 Soweto</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mziyonke Driving School. All rights reserved. Premium driving school in South Africa. | <a href="#" style="color: var(--gold);">Privacy Policy</a> | <a href="#" style="color: var(--gold);">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/27642952341" class="whatsapp-btn" target="_blank" title="Chat on WhatsApp">💬</a>
+
+    <script>
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Close menu when link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Active Navigation Link
+        const sections = document.querySelectorAll('section');
+        const navItems = document.querySelectorAll('.nav-links a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navItems.forEach(item => {
+                item.classList.remove('active');
+                if (item.getAttribute('href').slice(1) === current) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // FAQ Toggle
+        const faqItems = document.querySelectorAll('.faq-item');
+
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                // Close other items
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+                // Toggle current item
+                item.classList.toggle('active');
+            });
+        });
+
+        // Contact Form Submission
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const message = document.getElementById('message').value;
+            
+            // Create WhatsApp message
+            const whatsappMessage = `Hello Mziyonke Driving School,\n\nMy name is ${name}\nEmail: ${email}\nPhone: ${phone}\n\nMessage: ${message}`;
+            
+            // Encode message for WhatsApp
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            
+            // Redirect to WhatsApp
+            window.open(`https://wa.me/27642952341?text=${encodedMessage}`, '_blank');
+            
+            // Reset form
+            contactForm.reset();
+            
+            // Show success message
+            alert('Thank you! Your message will be sent via WhatsApp. Our team will respond shortly.');
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fadeIn');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .feature-box, .testimonial-card, .pricing-card, .step, .faq-item').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll behavior
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
